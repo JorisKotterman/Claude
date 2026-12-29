@@ -1,0 +1,7 @@
+# Je geheime API-key en je persoonlijke scores horen niet op GitHub.
+.env
+voortgang.json
+voortgang.json.tmp
+
+.venv/
+__pycache__/
